@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-11-29T23:51:24.326Z",
+ "updatedAt": "2026-12-07T00:00:19.084Z",
  "cellDeg": 1,
  "counts": {
   "ev": 227,
-  "fuel": 3930,
-  "food": 3957,
-  "toilet": 1911,
-  "surau": 6825,
-  "hospital": 3480,
-  "pharmacy": 1664,
-  "police": 1011,
-  "fire": 348,
+  "fuel": 3932,
+  "food": 3964,
+  "toilet": 1917,
+  "surau": 6864,
+  "hospital": 3509,
+  "pharmacy": 1672,
+  "police": 1016,
+  "fire": 349,
   "shelter": 103,
-  "workshop": 2838
+  "workshop": 2846
  },
  "cells": {
   "ev": [
